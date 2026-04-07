@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INI UNTUK NALAAAA</title>
+    <link rel="stylesheet" href="style3.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet"> 
+</head>
+<body>
+
+
+     <div class="container">
+    <!-- Video kecil -->
+    <div class="foto-box" id="fotoBox">
+      <img src="img1.jpg" alt="img1.jpg">
+    </div>
+
+        <!-- Kotak teks -->
+    <div class="text-box" id="textBox">
+      <div class="text-headbar"></div>
+      <div class="text-content" id="textContent">Aku punya surat buat kamu, dengerin yaa dan jangan kecewa plis.... AHHAHAH.
+        Teks nya bakal dimulai dalam 3 detik jadi persiapkan diri kamu ya NALAAA
+      </div>
+    </div>
+   
+      <!-- Tombol Start Game -->
+      <p id="caption">Aku punya hadiah loh, dibuka ya...</p>
+
+      <div class="text-row" id="caption2">
+      <span>Mau Lanjut main kan..?</span>
+      <a href="index2.html" class="next-btn">➜</a>
+    </div>
+  </div> 
+  
+  
+  
+  
+  
+  <script>
+    const fotoBox = document.getElementById("fotoBox");
+    const textBox = document.getElementById("textBox");5
+    const textContent = document.getElementById("textContent");
+    const caption = document.getElementById('caption');
+
+    const texts = [
+      "HAIII NABILA MULYA AKA NALAA NYAA ATUUU, GIMANA HARI KAMU? PASTI CAPEK KAN KEMARINN KITA ABIS KE UI TERUS MUTER MUTER DOANG HAHAHA, HARI INI FULL BELAJAR NANTI KITAA KETEMU LAGI YAA MINGGU DEPAN",
+      "AKUU CUMA MAUU BILANG, SEMANGAT TERUS YAA MENJALANI HARINYA.... JANGANN PATAHH SEMANGAAT, APAPUNNN HASIL YANG TERBAIK AKUUU TETEP BANGGA SAMA KAMU TERUSS. TAPI KALO KAMU SAMPE TEMBUS UI, WAAHH GAKK TAUU LAGI DEH AMA KAMU. KAYAKANYA AKUUUU BAKAL BANGGA BANGET PACARKU MASUK UI. TAPI POKOKNYA SEMANGAT TERUSSS...",
+      "OHHH IYAA AKUU MAU NGOMONG SESUATU DEEHH, BOLEHH KANN?? TAPII LEWAT VIDEO YAAAA.. KAMU TONTON VIDEONYA HEHEHEHE",
+      "VIDEONYA BAKAL MUNCUL... KALAU KAMUU KLIK TOMBOL YANG DIBAWAHH HEHEHE.. KALO GAK DI KLIK, NANTI TULISAN INI BAKAL MUNCUL DARI AWAL AYOOOO DI KLIKKK !!!!",
+      "TAPI KALO KAMUU BELOM BACA TULISANNYA DAN ADA YANG KELEWAT, BOLEHHH DIBACA LAGI KOKK SAMPE KEBACA SEMUA"
+    ];
+
+     let index = 0;
+
+      fotoBox.addEventListener("click", () => {
+      fotoBox.style.display = "none";
+      textBox.style.display = "block";
+      caption.style.display = "none";
+      
+
+      // Mulai looping teks
+      setInterval(() => {
+        textContent.textContent = texts[index];
+        index = (index + 1) % texts.length; // looping
+      }, 3000); // ganti setiap 3 detik
+      
+    });
+
+  </script>
+
+    
+</body>
+</html>

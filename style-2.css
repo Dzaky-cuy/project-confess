@@ -1,0 +1,188 @@
+   body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('background.jpg') no-repeat center center/cover;
+      font-family: "Chewy", sans-serif;
+      
+      
+    }
+
+ .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      /* Video dengan header bar */
+      .video-box {
+        display: inline-block;
+        border: 2px solid pink;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(255, 105, 180, 0.7);
+        overflow: hidden;
+        width: 500px; /* bisa sesuaikan */
+      }
+
+      .video-header {
+        background: pink;
+        color: white;
+        font-size: 14px;
+        text-align: right;
+        padding: 5px 10px;
+      }
+
+      .video-header .close-icon {
+        font-weight: bold;
+        cursor: default; /* hanya pajangan */
+      }
+
+      .video-box video {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+       .text-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .next-btn {
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        background: white;
+        border: 2px solid pink;
+        border-radius: 50px;
+        box-shadow: 0 3px 6px rgba(255, 105, 180, 0.5);
+        text-align: center;
+        line-height: 26px;
+        font-weight: bold;
+        color: pink;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .next-btn:hover {
+        background: pink;
+        color: white;
+      }
+
+ @media (max-width: 768px) {
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: url('background.jpg') no-repeat center center/cover;
+        font-family: 'Chewy', sans-serif;
+      }
+
+        .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin-top: 90px;
+      }
+
+      /* Video dengan header bar */
+      .video-box {
+        display: inline-block;
+        border: 2px solid pink;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(255, 105, 180, 0.7);
+        overflow: hidden;
+        width: 320px; /* sesuaikan ukuran */
+      }
+
+      .video-header {
+        background: pink;
+        color: white;
+        font-size: 14px;
+        text-align: right;
+        padding: 5px 10px;
+      }
+
+      .video-header .close-icon {
+        font-weight: bold;
+        cursor: default; /* hanya pajangan UI */
+      }
+
+      .video-box video {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .btn-start {
+        display: inline-block;
+        padding: 12px 30px;
+        background: white;
+        border: 2px solid pink;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(255, 105, 180, 0.5);
+        color: pink;
+        font-size: 16px;
+        font-weight: bold;
+        text-align: center;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+    .btn-start:hover {
+        background: pink;
+        color: white;
+        box-shadow: 0 6px 15px rgba(255, 105, 180, 0.8);
+      }
+      
+     /* Teks + tombol kecil */
+      .text-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .next-btn {
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        background: white;
+        border: 2px solid pink;
+        border-radius: 50px;
+        box-shadow: 0 3px 6px rgba(255, 105, 180, 0.5);
+        text-align: center;
+        line-height: 26px;
+        font-weight: bold;
+        color: pink;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .next-btn:hover {
+        background: pink;
+        color: white;
+      }
+}
+
+  
